@@ -5,7 +5,7 @@
 
 ハッカソン **Tornado 2026** チームD「んすんす」の作品です（旧名 TeToTe）。
 
-- 本番: https://hackathon-tau-mauve.vercel.app （スマートフォン向け。PC は F12 → スマートフォン表示）
+- 本番: https://fitt0-app.vercel.app （スマートフォン向け。PC は F12 → スマートフォン表示）
 - プレゼン動画（5分）: https://youtu.be/nB_QOWTI4G8
 
 [![fitt0 のプレゼン動画（クリックすると YouTube で再生）](https://img.youtube.com/vi/nB_QOWTI4G8/maxresdefault.jpg)](https://www.youtube.com/watch?v=nB_QOWTI4G8)
