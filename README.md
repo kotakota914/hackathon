@@ -20,6 +20,47 @@
 
 「最重要ではないから役所では後回し」「既存アプリでは不十分」。その空白を埋めるのが fitt0 です。
 
+## 画面
+
+実際に動いているアプリ（ https://fitt0-app.vercel.app ）の画面です。
+登録しなくても試せる **練習モード** で撮影しました。最初の画面の「登録前に使い方を体験する」から、同じ流れを誰でも体験できます。出てくる名前はすべて架空のサンプルです。
+
+| はじめの画面 | 練習モードの入口 |
+|:---:|:---:|
+| <img src="docs/images/screens/welcome.png" width="240" alt="はじめの画面。新規登録・ログイン・登録前に使い方を体験する"> | <img src="docs/images/screens/practice-menu.png" width="240" alt="練習モードの入口。手伝ってほしい人の流れと、手伝いたい人の流れを選ぶ"> |
+| 新規登録・ログインのほかに、登録前の体験を用意 | 依頼する側・手伝う側のどちらも、約 2 分で一通り試せる |
+
+### 依頼する側（高齢者）の流れ
+
+「依頼を書く → 応募が届く → 相手を選ぶ → やり取り → 完了」の 6 ステップです。
+
+| 1. 困りごとを書く | 2. 応募が届く | 3. 応募者を選ぶ |
+|:---:|:---:|:---:|
+| <img src="docs/images/screens/requester-1-write.png" width="240" alt="依頼を書く画面。例を押すだけで入力できる"> | <img src="docs/images/screens/requester-2-applied.png" width="240" alt="応募が1件届いたことを知らせる画面"> | <img src="docs/images/screens/requester-3-choose.png" width="240" alt="応募者のプロフィールを見て選ぶ画面"> |
+| 文字を打たなくても、例を押すだけで依頼できる | 手伝いたい人が現れると、お知らせが出る | 本人確認済みのマークと、お手伝い回数を見て選べる |
+
+| 4. トークでやり取り | 5. 完了を伝える | 6. キャラクターが育つ |
+|:---:|:---:|:---:|
+| <img src="docs/images/screens/requester-4-chat.png" width="240" alt="応募者とのトーク画面"> | <img src="docs/images/screens/requester-5-complete.png" width="240" alt="完了と評価を伝える画面"> | <img src="docs/images/screens/requester-6-character.png" width="240" alt="ありがとうポイントがたまり、キャラクターが育つ画面"> |
+| 都合のよい時間を、アプリの中で伝える | 「完了にする」で相手にありがとうが届く。星の評価は任意 | 助け合うほどポイントがたまり、キャラクターが育つ |
+
+### 手伝う側（学生）の流れ
+
+「近くの依頼を見る → 応募する → 選ばれる → やり取り → 完了報告」の 6 ステップです。
+
+| 1. 近くの依頼を見る | 2. 応募する | 3. 選ばれる |
+|:---:|:---:|:---:|
+| <img src="docs/images/screens/helper-1-nearby.png" width="240" alt="近くの依頼の一覧。徒歩の分数とかかる時間が表示される"> | <img src="docs/images/screens/helper-2-apply.png" width="240" alt="依頼の詳細を見て、ひとことを添えて応募する画面"> | <img src="docs/images/screens/helper-3-chosen.png" width="240" alt="依頼者に選ばれたことを知らせる画面"> |
+| 歩いて行ける範囲の困りごとが、徒歩の分数つきで並ぶ | ひとことを添えると選ばれやすくなる | 依頼した人に選ばれると、トークが開く |
+
+| 4. トークでやり取り | 5. 完了を報告する | 6. 実績になる |
+|:---:|:---:|:---:|
+| <img src="docs/images/screens/helper-4-chat.png" width="240" alt="依頼者とのトーク画面"> | <img src="docs/images/screens/helper-5-report.png" width="240" alt="手伝いの完了を報告する画面"> | <img src="docs/images/screens/helper-6-achievement.png" width="240" alt="お手伝い回数とポイントが記録される画面"> |
+| 伺う時間を、アプリの中で決める | 相手が確認すると完了になり、ポイントが入る | 手伝った回数とポイントが記録され、キャラクターも育つ |
+
+画面は 1 画面 1 操作を基本にし、いまどのステップにいるか（例：3 / 6）を常に上に出しています。
+音声での依頼、AI による聞き返し、自治体ダッシュボードなど、ログインが必要な画面はここには載せていません。
+
 ## 主要機能
 
 | 依頼する側（高齢者） | 支援する側（学生） |
