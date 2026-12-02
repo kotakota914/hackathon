@@ -8,6 +8,10 @@
 - 本番: https://hackathon-tau-mauve.vercel.app （スマートフォン向け。PC は F12 → スマートフォン表示）
 - プレゼン動画（5分）: https://youtu.be/nB_QOWTI4G8
 
+[![fitt0 のプレゼン動画（クリックすると YouTube で再生）](https://img.youtube.com/vi/nB_QOWTI4G8/maxresdefault.jpg)](https://www.youtube.com/watch?v=nB_QOWTI4G8)
+
+▶ 画像をクリックすると、YouTube でプレゼン動画（5分）が再生されます。
+
 ## なぜ作ったか
 
 - 高齢者の **51.0%** に日常生活の困りごとがあり（買い物・庭の手入れ・ゴミ出し）、**44.4%** は身内や友人を頼れない（板橋区 介護保険ニーズ調査 / 内閣府 令和5年度調査）。
